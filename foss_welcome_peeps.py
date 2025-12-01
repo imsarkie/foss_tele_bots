@@ -41,7 +41,7 @@ async def handle_service_messages(update: Update, context: ContextTypes.DEFAULT_
                 await context.bot.send_message(
                     chat_id=message.chat.id,
                     message_thread_id=WELCOME_TOPIC_ID if WELCOME_TOPIC_ID > 0 else None,
-                    text=f"Welcome {user.mention_html()}! 👋",
+                    text=f"Hi {user.mention_html()}! 👋\n A warm welcome to {message.chat.title}! We're happy to have you here ✨",
                     parse_mode='HTML'
                 )
 
